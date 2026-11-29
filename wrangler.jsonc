@@ -1,0 +1,16 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "puffi-cases-bot",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-29",
+  "vars": {
+    "WEB_APP_URL": "https://puffi-cases.pages.dev"
+  },
+  "secrets": {
+    "required": [
+      "BOT_TOKEN",
+      "WEBHOOK_SECRET"
+    ]
+  }
+}
